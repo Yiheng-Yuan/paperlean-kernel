@@ -1,0 +1,68 @@
+{
+  "spec": {
+    "schema": "paperlean/program/1",
+    "vars": [
+      {
+        "id": "X",
+        "lo": -3,
+        "hi": 3,
+        "role": "input"
+      },
+      {
+        "id": "T",
+        "lo": -1,
+        "hi": 1,
+        "role": "latent"
+      }
+    ],
+    "assume": [
+      "le",
+      [
+        "abs",
+        [
+          "sub",
+          "X",
+          "T"
+        ]
+      ],
+      1
+    ],
+    "goals": [
+      {
+        "id": "accurate",
+        "assert": [
+          "le",
+          [
+            "abs",
+            [
+              "sub",
+              "out",
+              "T"
+            ]
+          ],
+          0
+        ]
+      },
+      {
+        "id": "withinOne",
+        "assert": [
+          "le",
+          [
+            "abs",
+            [
+              "sub",
+              "out",
+              "T"
+            ]
+          ],
+          1
+        ]
+      }
+    ]
+  },
+  "program": [
+    "div",
+    "X",
+    2
+  ]
+}

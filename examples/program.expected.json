@@ -1,0 +1,32 @@
+{
+    "data": {
+        "example": {
+            "T": -1,
+            "X": -2
+        },
+        "summary": {
+            "eligible": 9,
+            "failed": 4,
+            "first": {
+                "id": "accurate",
+                "out": -1,
+                "values": {
+                    "T": 0,
+                    "X": -1
+                }
+            },
+            "goals": [
+                {
+                    "failed": 4,
+                    "id": "accurate"
+                },
+                {
+                    "failed": 0,
+                    "id": "withinOne"
+                }
+            ],
+            "total": 21
+        }
+    },
+    "ok": true
+}

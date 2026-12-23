@@ -1,0 +1,188 @@
+{
+    "data": {
+        "assumptionsChallenged": false,
+        "compatible": 6,
+        "dataHash": "ef119988d9bd941ca61218168146bf073a7bc220ede4b0a07f5841603acf723b",
+        "designs": [
+            {
+                "buckets": 3,
+                "id": "early",
+                "predictions": [
+                    [
+                        null,
+                        1,
+                        1
+                    ],
+                    [
+                        null,
+                        1,
+                        0
+                    ]
+                ],
+                "separated": 11,
+                "worst": 3
+            },
+            {
+                "buckets": 2,
+                "id": "mid",
+                "predictions": [
+                    [
+                        0,
+                        null,
+                        0
+                    ],
+                    [
+                        0,
+                        null,
+                        -1
+                    ]
+                ],
+                "separated": 8,
+                "worst": 4
+            },
+            {
+                "buckets": 2,
+                "id": "late",
+                "predictions": [
+                    [
+                        null,
+                        1,
+                        1
+                    ],
+                    [
+                        null,
+                        1,
+                        1
+                    ]
+                ],
+                "separated": 5,
+                "worst": 5
+            }
+        ],
+        "edges": [
+            {
+                "from": "X",
+                "options": [
+                    1
+                ],
+                "to": "Y"
+            },
+            {
+                "from": "X",
+                "options": [
+                    0,
+                    1
+                ],
+                "to": "Z"
+            },
+            {
+                "from": "Y",
+                "options": [
+                    0,
+                    1
+                ],
+                "to": "Z"
+            }
+        ],
+        "examined": 54,
+        "externalValidity": "not_established",
+        "graphs": 3,
+        "holdout": [
+            {
+                "cover": 2,
+                "id": "pair",
+                "total": 6
+            }
+        ],
+        "jointCover": 2,
+        "kernel": "paperlean-kernel/2.1.0",
+        "lags": [
+            1,
+            2
+        ],
+        "layers": [
+            {
+                "detail": "Finite consistency within the declared signed ordered model, not causal validity.",
+                "id": "logic",
+                "status": "conditional"
+            },
+            {
+                "detail": "Iterative and recursive semantics agree on each displayed witness and requested condition. This is not compiler verification.",
+                "id": "program",
+                "status": "checked"
+            },
+            {
+                "detail": "Shape, masks, duplicate trials and supplied digest only. No authentication of reality.",
+                "id": "data",
+                "status": "checked"
+            },
+            {
+                "detail": "Evidence labels are supplied by the researcher. Reality is unverified.",
+                "id": "assumptions",
+                "status": "conditional"
+            },
+            {
+                "detail": "Exact enumeration. A single survivor is unique only within this finite hypothesis class.",
+                "id": "identifiability",
+                "status": "ambiguous"
+            },
+            {
+                "detail": "Held-out conditions never filter the fitted set. Joint coverage is a compatibility test, not a selection rule.",
+                "id": "external",
+                "status": "limited"
+            },
+            {
+                "detail": "Minimize the largest surviving group, then maximize separated unordered pairs. A tie uses the condition id.",
+                "id": "falsifiability",
+                "status": "testable"
+            }
+        ],
+        "perLag": [
+            {
+                "compatible": 3,
+                "lag": 1
+            },
+            {
+                "compatible": 3,
+                "lag": 2
+            }
+        ],
+        "policyHash": "fb1874adf412acd4c7e55e65a00cb53ea073032cfc49c308d6362e135aab3f15",
+        "reality": "unverified",
+        "setHash": "bb51dfb4a6875dbef32a049e7f9703a3badd2f330299b486ddc9e377c2be2581",
+        "status": "ambiguous",
+        "witnesses": [
+            {
+                "edges": [
+                    {
+                        "from": "X",
+                        "to": "Y",
+                        "weight": 1
+                    },
+                    {
+                        "from": "X",
+                        "to": "Z",
+                        "weight": 1
+                    }
+                ],
+                "lag": 1
+            },
+            {
+                "edges": [
+                    {
+                        "from": "X",
+                        "to": "Y",
+                        "weight": 1
+                    },
+                    {
+                        "from": "Y",
+                        "to": "Z",
+                        "weight": 1
+                    }
+                ],
+                "lag": 1
+            }
+        ]
+    },
+    "ok": true
+}

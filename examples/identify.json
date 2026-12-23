@@ -1,0 +1,76 @@
+{
+  "schema": "paperlean/mechanism/1",
+  "nodes": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "lags": [
+    1,
+    2
+  ],
+  "designs": [
+    {
+      "id": "early",
+      "fix": {
+        "X": 1
+      },
+      "time": 1
+    },
+    {
+      "id": "mid",
+      "fix": {
+        "Y": -1
+      },
+      "time": 0
+    },
+    {
+      "id": "late",
+      "fix": {
+        "X": 1
+      },
+      "time": 2
+    }
+  ],
+  "source": {
+    "kind": "synthetic",
+    "label": "Three anonymous integer nodes",
+    "sha256": "ef119988d9bd941ca61218168146bf073a7bc220ede4b0a07f5841603acf723b"
+  },
+  "assumptions": [
+    {
+      "id": "order",
+      "status": "assumed",
+      "evidence": "Ordered, saturating states with a single shared delay."
+    }
+  ],
+  "observations": [
+    {
+      "id": "first",
+      "fix": {
+        "X": 1
+      },
+      "time": 0,
+      "values": [
+        null,
+        1,
+        1
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "pair",
+      "fix": {
+        "X": -1,
+        "Y": 1
+      },
+      "time": 0,
+      "values": [
+        null,
+        null,
+        1
+      ]
+    }
+  ]
+}
